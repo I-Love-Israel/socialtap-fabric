@@ -11,7 +11,7 @@
   },
   {
     "path": "gradle.properties",
-    "sha256": "c9d99a6ba76fb32c058830ffca52bba56e3c339e991feb3e768f10046724f952",
+    "sha256": "4ac81db8cde5e86fc0615a76c8bbdeaa0a90fabc2879ce81efa3690019a68c1b",
     "bytes": 194
   },
   {
@@ -85,14 +85,19 @@
     "bytes": 969
   },
   {
+    "path": "mc26_3/src/main/java/social/socialtap/mc/SdlInput.java",
+    "sha256": "1ea2463c3b684f6576bd18ec1a98ef6eb6fdd89ba735c0c3fa08fdcf09a91f83",
+    "bytes": 1524
+  },
+  {
     "path": "mc26_3/src/main/java/social/socialtap/mc/SocialTapClient.java",
-    "sha256": "3eaad12960e6ad304b7b09295f7c77595e5f73279777a1de2bf717cb8e712633",
-    "bytes": 10286
+    "sha256": "b1d6428c50f4b531a11bb93623bab0c6bb0030f4c0aeb21c105b6a48ea3f90c3",
+    "bytes": 10257
   },
   {
     "path": "mc26_3/src/main/java/social/socialtap/mc/SocialTapScreen.java",
-    "sha256": "09389559e4149d13a5e10fb6ac81a904367aa8dbe01de0dd044d5a33a9f7a283",
-    "bytes": 2199
+    "sha256": "b0fc6cf2ff157c73994ec3d3237b6b451cd025924bcad899b866dae3c7c9c87a",
+    "bytes": 2486
   },
   {
     "path": "mc26_3/src/main/resources/assets/socialtap/lang/en_us.json",
