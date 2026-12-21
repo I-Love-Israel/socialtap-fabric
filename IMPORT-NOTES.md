@@ -1,5 +1,7 @@
 # socialtap-fabric
 
+Version 1.6.2 identifies the local computer during SocialTap sign-in. Built with Java 25 for Minecraft 1.21.4, 26.2 and 26.3. Each JAR was checked for its version and the new authorization parameter. In-game sign-in still requires a real account.
+
 Source snapshot: source.zip (extract to work on the project). File hashes are in source-manifest.json. AGENTS.md records the required commit-and-push workflow.
 
 socialtap-fabric-26.3-1.6.1.jar, socialtap-fabric-26.2-1.6.1.jar and socialtap-fabric-1.21.4-1.6.1.jar were built from this source snapshot on 2026-11-30 with `gradlew clean build` (Java 25). Version 1.6.1 fixes input on 26.3: 1.6.0 used the old key and mouse button numbers and never asked 26.3 for text input, so the Social Tap window could not be typed in or clicked there, and menu clicks on the overlay were ignored. 26.2 and 1.21.4 only change version number. Checked by compiling and inspecting the bytecode, not by running the game.
